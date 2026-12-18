@@ -31,6 +31,52 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+class Details:
+    def getName(self):
+        self.name = input("Enter name: ")
+    def getAge(self):
+        self.age = input("Enter age: ")
+
+class Employee(Details):
+    def getEmployeeDetails(self):
+        self.employee_id = input("Enter employee id: ")
+        self.department = input("Enter department: ")
+    def printEmployeeDetails(self):
+        print("\nEmployee Details:")
+        print("Name:", self.name)
+        print("Age:", self.age)
+        print("Employee ID:", self.employee_id)
+        print("Department:", self.department)
+
+class Patient(Details):
+    def getPatientDetails(self):
+        self.patient_id = input("Enter patient id: ")
+        self.disease = input("Enter disease: ")
+    def printPatientDetails(self):
+        print("\nPatient Details:")
+        print("Name:", self.name)
+        print("Age:", self.age)
+        print("Patient ID:", self.patient_id)
+        print("Disease:", self.disease)
+
+e = Employee()
+e.getName()
+e.getAge()
+e.getEmployeeDetails()
+e.printEmployeeDetails()
+
+p = Patient()
+p.getName()
+p.getAge()
+p.getPatientDetails()
+p.printPatientDetails()
 ## Sample Output
+<img width="1462" height="702" alt="image" src="https://github.com/user-attachments/assets/ddf4844f-8c13-4ccc-b660-a715e7ff0533" />
+
+## Result
+The program executed successfully and produced the required output.
+
+
+
+
 
